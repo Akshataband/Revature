@@ -1,0 +1,25 @@
+/* Page background */
+    body { background-color: #f8f9fa; }
+
+    /* Layout container */
+    .quiz-container { max-width: 960px; margin: 32px auto; }
+
+    /* Buttons styling per requirement */
+    .btn-main { background-color: #2e7d32; color: #fff; border: none; }
+    .btn-main:hover { background-color: #1b5e20; color: #fff; }
+
+    .btn-nav { background-color: #c8e6c9; color: #1b5e20; border: 1px solid #81c784; }
+    .btn-nav:hover { background-color: #a5d6a7; color: #1b5e20; }
+
+    /* Option styling & result highlighting */
+    .option { border: 1px solid transparent; border-radius: 0.5rem; padding: 0.5rem 0.75rem; margin-bottom: 0.5rem; transition: background-color 0.15s ease, border-color 0.15s ease; }
+    .option:hover { background-color: #f1f8e9; }
+    .option.correct { border-color: #2e7d32; background-color: #e8f5e9; }
+    .option.wrong   { border-color: #c62828; background-color: #ffebee; }
+
+    .question-list .btn { margin: 0.15rem; }
+
+    .timer { font-weight: 600; color: #c62828; }
+    .progress { height: 8px; }
+
+    .disabled { pointer-events: none; opacity: 0.7; }
